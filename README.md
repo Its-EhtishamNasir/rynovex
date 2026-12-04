@@ -28,4 +28,16 @@ The inquiry endpoint is `POST /api/inquiries`; it validates submissions, limits 
 npm run build
 ```
 
-For production, deploy the Node server and frontend, then configure the same environment variables on the server. Ensure the frontend's `/api` requests are routed to that backend.
+For deployments outside Vercel, deploy the Node server and frontend separately, configure the same environment variables on the server, and route frontend `/api` requests to that backend.
+
+## Deploy to Vercel
+
+The Vercel function at `api/inquiries.js` serves the contact form endpoint. Vercel uses `vercel.json` to build the Vite app into `dist`.
+
+After importing this GitHub repository into Vercel, add these environment variables in **Project Settings → Environment Variables** for each environment you deploy:
+
+- `GMAIL_USER`
+- `GMAIL_APP_PASSWORD`
+- `CONTACT_EMAIL`
+
+Add secrets directly in Vercel; do not upload or commit the local `.env` file. Redeploy after setting or changing environment variables.
