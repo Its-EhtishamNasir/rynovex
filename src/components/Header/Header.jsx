@@ -1,0 +1,45 @@
+import { useEffect, useState } from 'react'
+import { ChevronDown, Menu, X } from 'lucide-react'
+import Button from '../Button/Button'
+import './Header.css'
+
+export default function Header() {
+  const [open, setOpen] = useState(false)
+  useEffect(() => {
+    document.body.classList.toggle('menu-open', open)
+    return () => document.body.classList.remove('menu-open')
+  }, [open])
+  const close = () => setOpen(false)
+  return (
+    <header className="header">
+      <div className="container header-inner">
+        <a href="#home" className="brand" onClick={close} aria-label="Rynovex home">
+          <img src="/logo.png" alt="Rynovex logo" />
+          <span>RYNOVEX</span>
+        </a>
+        <button className="menu-toggle" onClick={() => setOpen(!open)} aria-label="Toggle navigation" aria-expanded={open}>
+          {open ? <X /> : <Menu />}
+        </button>
+        <nav className={`nav ${open ? 'nav-open' : ''}`} aria-label="Main navigation">
+          <a href="#home" onClick={close}>Home</a>
+          <a href="#about" onClick={close}>About</a>
+          <div className="nav-dropdown">
+            <a href="#services" onClick={close}>Services <ChevronDown size={15} /></a>
+            <div className="dropdown-menu">
+              <a href="#services" onClick={close}>Digital Marketing</a>
+              <a href="#services" onClick={close}>SEO</a>
+              <a href="#services" onClick={close}>Web Development</a>
+              <a href="#services" onClick={close}>UI/UX Design</a>
+              <a href="#services" onClick={close}>E-Commerce</a>
+              <a href="#services" onClick={close}>Graphic Design</a>
+            </div>
+          </div>
+          <a href="#portfolio" onClick={close}>Portfolio</a>
+          <a href="#process" onClick={close}>Our Process</a>
+          <a href="#contact" onClick={close}>Contact</a>
+          <Button href="#contact" className="nav-cta" onClick={close}>Get a Quote</Button>
+        </nav>
+      </div>
+    </header>
+  )
+}

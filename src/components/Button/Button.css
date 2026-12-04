@@ -1,0 +1,5 @@
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 52px; padding: 0 22px; border: 1px solid transparent; border-radius: 10px; font-weight: 700; cursor: pointer; transition: transform .2s, box-shadow .2s, background .2s; }
+.btn:hover { cursor: pointer; transform: translateY(-2px); }
+.btn-primary { color: white; background: var(--primary); box-shadow: 0 10px 24px rgba(21,94,239,.22); }
+.btn-primary:hover { background: var(--primary-dark); }
+.btn-secondary { color: var(--navy); background: white; border-color: var(--line); }

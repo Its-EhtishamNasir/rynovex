@@ -1,0 +1,9 @@
+.service-card { padding: 28px; min-height: 390px; background: white; border: 1px solid var(--line); border-radius: var(--radius); transition: transform .25s, border-color .25s, box-shadow .25s; }
+.service-card:hover { cursor: pointer; transform: translateY(-7px); border-color: #bfd2ff; box-shadow: var(--shadow); }
+.service-icon { display: grid; place-items: center; width: 54px; height: 54px; margin-bottom: 24px; color: var(--primary); background: var(--soft); border-radius: 14px; }
+.service-card h3 { margin-bottom: 12px; font-size: 21px; }
+.service-card p { min-height: 54px; color: var(--muted); line-height: 1.55; }
+.service-card ul { display: grid; gap: 7px; padding: 0 0 18px; margin: 20px 0 0; list-style: none; }
+.service-card li { color: #475467; font-size: 14px; }
+.service-card li::before { content: '•'; color: var(--accent); margin-right: 9px; }
+.service-link { display: inline-flex; align-items: center; gap: 6px; color: var(--primary); font-weight: 700; }
