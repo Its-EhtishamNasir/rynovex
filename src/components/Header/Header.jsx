@@ -5,11 +5,15 @@ import './Header.css'
 
 export default function Header() {
   const [open, setOpen] = useState(false)
+  const [servicesOpen, setServicesOpen] = useState(false)
   useEffect(() => {
     document.body.classList.toggle('menu-open', open)
     return () => document.body.classList.remove('menu-open')
   }, [open])
-  const close = () => setOpen(false)
+  const close = () => {
+    setOpen(false)
+    setServicesOpen(false)
+  }
   return (
     <header className="header">
       <div className="container header-inner">
@@ -17,15 +21,27 @@ export default function Header() {
           <img src="/logo.png" alt="Rynovex logo" />
           <span>RYNOVEX</span>
         </a>
-        <button className="menu-toggle" onClick={() => setOpen(!open)} aria-label="Toggle navigation" aria-expanded={open}>
+        <button className="menu-toggle" onClick={() => {
+          setOpen(!open)
+          if (open) setServicesOpen(false)
+        }} aria-label="Toggle navigation" aria-expanded={open}>
           {open ? <X /> : <Menu />}
         </button>
         <nav className={`nav ${open ? 'nav-open' : ''}`} aria-label="Main navigation">
           <a href="#home" onClick={close}>Home</a>
           <a href="#about" onClick={close}>About</a>
-          <div className="nav-dropdown">
-            <a href="#services" onClick={close}>Services <ChevronDown size={15} /></a>
-            <div className="dropdown-menu">
+          <div className={`nav-dropdown ${servicesOpen ? 'nav-dropdown-open' : ''}`}>
+            <a className="services-link" href="#services" onClick={close}>Services <ChevronDown size={15} /></a>
+            <button
+              className="services-toggle"
+              type="button"
+              aria-expanded={servicesOpen}
+              aria-controls="services-menu"
+              onClick={() => setServicesOpen(!servicesOpen)}
+            >
+              Services <ChevronDown size={15} />
+            </button>
+            <div className="dropdown-menu" id="services-menu">
               <a href="#services" onClick={close}>Digital Marketing</a>
               <a href="#services" onClick={close}>SEO</a>
               <a href="#services" onClick={close}>Web Development</a>
