@@ -24,7 +24,7 @@ export default function Footer() {
             ))}
           </nav>
         </div>
-        <div><h3>Company</h3><a href="#about">About Us</a><a href="#portfolio">Portfolio</a><a href="#process">Our Process</a><a href="#contact">Contact</a></div>
+        <div><h3>Company</h3><a href="#about">About Us</a><a href="#portfolio">Capabilities</a><a href="#process">Our Process</a><a href="#contact">Contact</a></div>
         <div><h3>Services</h3><a href="#services">Digital Marketing</a><a href="#services">SEO</a><a href="#services">Web Development</a><a href="#services">UI/UX Design</a><a href="#services">E-Commerce</a></div>
         <div><h3>Contact</h3><p><MapPin size={16} /> Pakistan, Rahim Yar Khan</p><p><Mail size={16} /> rynovex.ai@gmail.com</p><p><Phone size={16} /> +92 3360716389</p></div>
       </div>

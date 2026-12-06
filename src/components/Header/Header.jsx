@@ -50,7 +50,7 @@ export default function Header() {
               <a href="#services" onClick={close}>Graphic Design</a>
             </div>
           </div>
-          <a href="#portfolio" onClick={close}>Portfolio</a>
+          <a href="#portfolio" onClick={close}>Capabilities</a>
           <a href="#process" onClick={close}>Our Process</a>
           <a href="#contact" onClick={close}>Contact</a>
           <Button href="#contact" className="nav-cta" onClick={close}>Get a Quote</Button>
