@@ -42,12 +42,12 @@ export default function Header() {
               Services <ChevronDown size={15} />
             </button>
             <div className="dropdown-menu" id="services-menu">
-              <a href="#services" onClick={close}>Digital Marketing</a>
-              <a href="#services" onClick={close}>SEO</a>
               <a href="#services" onClick={close}>Web Development</a>
               <a href="#services" onClick={close}>UI/UX Design</a>
               <a href="#services" onClick={close}>E-Commerce</a>
-              <a href="#services" onClick={close}>Graphic Design</a>
+              <a href="#services" onClick={close}>Maintenance &amp; Support</a>
+              <a href="#services" onClick={close}>CMS Development</a>
+              <a href="#services" onClick={close}>Python Automation &amp; AI</a>
             </div>
           </div>
           <a href="#portfolio" onClick={close}>Industries</a>

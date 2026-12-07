@@ -74,8 +74,8 @@ export default function Contact() {
             <label>Select Service
               <select name="service" defaultValue="">
                 <option value="" disabled>Choose a service</option>
-                <option>Digital Marketing</option><option>SEO</option><option>Web Development</option>
-                <option>UI/UX Design</option><option>E-Commerce</option><option>Graphic Design</option>
+                <option>Web Development</option><option>UI/UX Design</option><option>E-Commerce</option>
+                <option>Maintenance &amp; Support</option><option>CMS Development</option><option>Python Automation &amp; AI</option>
               </select>
             </label>
           </div>

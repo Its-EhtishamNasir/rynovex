@@ -11,7 +11,7 @@ export default function Hero() {
         <motion.div className="hero-copy" initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: .65 }}>
           <span className="hero-label"><span /> Independent digital agency</span>
           <h1>Building digital experiences that <em>grow your business.</em></h1>
-          <p>We help businesses grow online with powerful websites, strategic digital marketing, creative design, and result-driven SEO solutions.</p>
+          <p>We build polished websites, create WordPress and Shopify experiences, keep your site running smoothly, and automate work with Python and AI.</p>
           <div className="hero-actions">
             <Button href="#contact">Let's Talk <ArrowRight size={18} /></Button>
             <Button href="#services" variant="secondary">Explore Our Services</Button>
