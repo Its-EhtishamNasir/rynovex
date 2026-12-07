@@ -4,17 +4,17 @@ import Button from '../../components/Button/Button'
 import './Hero.css'
 
 const destinations = [
-  { name: 'Los Angeles', x: 48, y: 178, labelX: 24, labelY: 154, width: 92, route: 'M 450 210 Q 238 38 48 178' },
-  { name: 'Toronto', x: 190, y: 128, labelX: 144, labelY: 96, width: 75, route: 'M 450 210 Q 300 58 190 128' },
-  { name: 'New York', x: 255, y: 150, labelX: 226, labelY: 158, width: 78, route: 'M 450 210 Q 304 120 255 150' },
-  { name: 'London', x: 348, y: 102, labelX: 307, labelY: 72, width: 72, route: 'M 450 210 Q 360 44 348 102' },
-  { name: 'Berlin', x: 407, y: 116, labelX: 397, labelY: 86, width: 68, route: 'M 450 210 Q 412 56 407 116' },
-  { name: 'Dubai', x: 432, y: 202, labelX: 366, labelY: 216, width: 66, route: 'M 450 210 Q 369 166 432 202' },
-  { name: 'Tokyo', x: 650, y: 174, labelX: 620, labelY: 144, width: 70, route: 'M 450 210 Q 556 95 650 174' },
-  { name: 'Singapore', x: 526, y: 270, labelX: 510, labelY: 278, width: 88, route: 'M 450 210 Q 492 222 526 270' },
-  { name: 'Sydney', x: 590, y: 356, labelX: 553, labelY: 368, width: 74, route: 'M 450 210 Q 545 292 590 356' },
-  { name: 'São Paulo', x: 255, y: 350, labelX: 259, labelY: 364, width: 78, route: 'M 450 210 Q 304 271 255 350' },
-  { name: 'Johannesburg', x: 408, y: 349, labelX: 408, labelY: 367, width: 104, route: 'M 450 210 Q 390 284 408 349' },
+  { name: 'Los Angeles', x: 48, y: 178, labelX: 24, labelY: 154, width: 108, route: 'M 450 210 Q 238 38 48 178' },
+  { name: 'Toronto', x: 190, y: 128, labelX: 144, labelY: 96, width: 82, route: 'M 450 210 Q 300 58 190 128' },
+  { name: 'New York', x: 255, y: 150, labelX: 226, labelY: 158, width: 90, route: 'M 450 210 Q 304 120 255 150' },
+  { name: 'London', x: 348, y: 102, labelX: 307, labelY: 72, width: 78, route: 'M 450 210 Q 360 44 348 102' },
+  { name: 'Berlin', x: 407, y: 116, labelX: 397, labelY: 86, width: 72, route: 'M 450 210 Q 412 56 407 116' },
+  { name: 'Dubai', x: 432, y: 202, labelX: 366, labelY: 216, width: 74, route: 'M 450 210 Q 369 166 432 202' },
+  { name: 'Tokyo', x: 650, y: 174, labelX: 620, labelY: 144, width: 78, route: 'M 450 210 Q 556 95 650 174' },
+  { name: 'Singapore', x: 526, y: 270, labelX: 510, labelY: 278, width: 104, route: 'M 450 210 Q 492 222 526 270' },
+  { name: 'Sydney', x: 590, y: 356, labelX: 553, labelY: 368, width: 82, route: 'M 450 210 Q 545 292 590 356' },
+  { name: 'São Paulo', x: 255, y: 350, labelX: 259, labelY: 364, width: 88, route: 'M 450 210 Q 304 271 255 350' },
+  { name: 'Johannesburg', x: 408, y: 349, labelX: 408, labelY: 367, width: 124, route: 'M 450 210 Q 390 284 408 349' },
 ]
 
 export default function Hero() {
