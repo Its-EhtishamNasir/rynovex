@@ -18,22 +18,30 @@ export default function About() {
             <div className="clarity-scene" aria-hidden="true">
               <div className="clarity-grid" />
               <svg className="clarity-paths" viewBox="0 0 480 300" preserveAspectRatio="xMidYMid meet">
-                <path className="clarity-path" d="M28 34 C108 34 150 88 224 139" />
-                <path className="clarity-path clarity-path-two" d="M452 30 C372 34 326 87 256 139" />
-                <path className="clarity-path clarity-path-three" d="M35 271 C115 257 163 212 224 163" />
-                <path className="clarity-path clarity-path-four" d="M445 268 C365 254 317 209 256 163" />
-                <path className="clarity-sweep" d="M28 34 C108 34 150 88 224 139" />
-                <path className="clarity-sweep clarity-sweep-two" d="M452 30 C372 34 326 87 256 139" />
-                <path className="clarity-sweep clarity-sweep-three" d="M35 271 C115 257 163 212 224 163" />
-                <path className="clarity-sweep clarity-sweep-four" d="M445 268 C365 254 317 209 256 163" />
-                <path className="clarity-flow" d="M28 34 C108 34 150 88 224 139" />
-                <path className="clarity-flow clarity-flow-two" d="M452 30 C372 34 326 87 256 139" />
-                <path className="clarity-flow clarity-flow-three" d="M35 271 C115 257 163 212 224 163" />
-                <path className="clarity-flow clarity-flow-four" d="M445 268 C365 254 317 209 256 163" />
-                <circle className="clarity-node clarity-node-one" cx="28" cy="34" r="4" />
-                <circle className="clarity-node clarity-node-two" cx="452" cy="30" r="4" />
-                <circle className="clarity-node clarity-node-three" cx="35" cy="271" r="4" />
-                <circle className="clarity-node clarity-node-four" cx="445" cy="268" r="4" />
+                <g className="clarity-orbit clarity-orbit-one">
+                  <path className="clarity-path" d="M28 34 C108 34 150 88 224 139" />
+                  <path className="clarity-sweep" d="M28 34 C108 34 150 88 224 139" />
+                  <path className="clarity-flow" d="M28 34 C108 34 150 88 224 139" />
+                  <circle className="clarity-node clarity-node-one" cx="28" cy="34" r="4" />
+                </g>
+                <g className="clarity-orbit clarity-orbit-two">
+                  <path className="clarity-path clarity-path-two" d="M452 30 C372 34 326 87 256 139" />
+                  <path className="clarity-sweep clarity-sweep-two" d="M452 30 C372 34 326 87 256 139" />
+                  <path className="clarity-flow clarity-flow-two" d="M452 30 C372 34 326 87 256 139" />
+                  <circle className="clarity-node clarity-node-two" cx="452" cy="30" r="4" />
+                </g>
+                <g className="clarity-orbit clarity-orbit-three">
+                  <path className="clarity-path clarity-path-three" d="M35 271 C115 257 163 212 224 163" />
+                  <path className="clarity-sweep clarity-sweep-three" d="M35 271 C115 257 163 212 224 163" />
+                  <path className="clarity-flow clarity-flow-three" d="M35 271 C115 257 163 212 224 163" />
+                  <circle className="clarity-node clarity-node-three" cx="35" cy="271" r="4" />
+                </g>
+                <g className="clarity-orbit clarity-orbit-four">
+                  <path className="clarity-path clarity-path-four" d="M445 268 C365 254 317 209 256 163" />
+                  <path className="clarity-sweep clarity-sweep-four" d="M445 268 C365 254 317 209 256 163" />
+                  <path className="clarity-flow clarity-flow-four" d="M445 268 C365 254 317 209 256 163" />
+                  <circle className="clarity-node clarity-node-four" cx="445" cy="268" r="4" />
+                </g>
               </svg>
               <div className="clarity-core">
                 <div className="clarity-logo-shell">
