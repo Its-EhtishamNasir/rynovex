@@ -3,12 +3,13 @@
 .industries-copy{min-width:0}
 .industries-copy h2{margin:0 0 16px;font-size:clamp(38px,4.2vw,54px);line-height:1.05;letter-spacing:-.045em}
 .industries-copy>p{max-width:500px;margin:0;color:var(--muted);font-size:17px;line-height:1.7}
-.industry-list{display:grid;gap:3px;margin:25px 0 23px}
+.industry-list{margin:25px 0 23px}
+.industry-list-items{display:grid;gap:3px}
 .industry-list button{display:grid;grid-template-columns:36px minmax(0,1fr);align-items:center;gap:12px;min-height:39px;padding:2px 8px;color:#aab2c2;background:transparent;border:0;border-radius:9px;text-align:left;cursor:pointer;transition:color .2s ease,background .2s ease}
 .industry-list button:hover{color:var(--navy);background:#f8faff}
 .industry-list button.active{color:var(--navy)}
-.industry-icon{display:grid;place-items:center;width:34px;height:34px;color:var(--primary)}
-.industry-list button:not(.active) .industry-icon{visibility:hidden}
+.industry-icon{display:grid;place-items:center;width:34px;height:34px;color:var(--primary);transition:opacity .35s ease,transform .35s ease}
+.industry-list button:not(.active) .industry-icon{opacity:0;transform:scale(.8)}
 .industry-label{font-size:17px;font-weight:600;transition:color .2s ease,font-weight .2s ease}
 .industry-list button.active .industry-label{font-weight:750}
 .industry-list button:focus-visible,.industries-cta:focus-visible{outline:3px solid rgba(21,94,239,.28);outline-offset:3px}
@@ -21,4 +22,4 @@
 .industries-photo:hover img{transform:scale(1.025)}
 @media(max-width:900px){.industries-layout{gap:40px}.industry-list button{gap:8px}.industries-copy>p{font-size:16px}}
 @media(max-width:700px){.industries-layout{grid-template-columns:1fr;gap:30px}.industries-copy h2{font-size:clamp(36px,8vw,48px)}.industry-list{margin:22px 0}.industry-list button{min-height:42px}.industries-photo{aspect-ratio:1.45}}
-@media(prefers-reduced-motion:reduce){.industries-photo img,.industry-list button,.industries-cta,.industries-cta svg{transition-duration:.01ms}}
+@media(prefers-reduced-motion:reduce){.industries-photo img,.industry-list button,.industry-icon,.industries-cta,.industries-cta svg{transition-duration:.01ms}}
