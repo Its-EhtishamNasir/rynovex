@@ -9,7 +9,7 @@ export default function Hero() {
       <div className="hero-orb orb-one" /><div className="hero-orb orb-two" />
       <div className="container hero-grid">
         <motion.div className="hero-copy" initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: .65 }}>
-          <span className="hero-label"><span /> Independent digital agency</span>
+          <span className="hero-label"><span /> Digital solutions company</span>
           <h1>Building digital experiences that <em>grow your business.</em></h1>
           <p>We build polished websites, create WordPress and Shopify experiences, keep your site running smoothly, and automate work with Python and AI.</p>
           <div className="hero-actions">

@@ -1,6 +1,6 @@
-# Rynovex Agency Website
+# Rynovex Company Website
 
-A responsive React + Vite agency website with an Express endpoint for contact inquiries.
+A responsive React + Vite company website with an Express endpoint for contact inquiries.
 
 ## Configure email
 
