@@ -1,6 +1,25 @@
-import { Quote } from 'lucide-react'
-import { testimonials } from '../../data/testimonials'
+import { ArrowRight } from 'lucide-react'
 import './Testimonials.css'
+
 export default function Testimonials() {
- return <section className="section section-soft"><div className="container"><div className="section-heading center"><span className="eyebrow">Testimonials</span><h2>What future partners may say</h2><p>Example testimonial content shown only as a design placeholder.</p></div><div className="testimonials-grid">{testimonials.map((t,i)=><article key={i}><Quote/><p>“{t.quote}”</p><small>{t.label}</small></article>)}</div></div></section>
+  return (
+    <section className="experience-banner" aria-labelledby="partner-experience-title">
+      <img
+        className="experience-banner-image"
+        src="/team-collaboration.jpg"
+        alt="A team discussing a project together around a table"
+        loading="lazy"
+        decoding="async"
+      />
+      <div className="experience-banner-overlay" />
+      <div className="experience-banner-content">
+        <span className="experience-banner-eyebrow">The Rynovex experience</span>
+        <h2 id="partner-experience-title">Good work starts with a good conversation.</h2>
+        <p>Tell us what you’re building. We’ll help you find the right digital solution.</p>
+        <a className="experience-banner-cta" href="#contact">
+          Let’s talk <ArrowRight size={18} aria-hidden="true" />
+        </a>
+      </div>
+    </section>
+  )
 }
