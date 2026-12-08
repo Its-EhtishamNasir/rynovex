@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useState } from 'react'
 import { motion, useReducedMotion } from 'framer-motion'
 import {
   ArrowRight,
@@ -21,27 +21,12 @@ const industries = [
 ]
 
 export default function Portfolio() {
-  const [activeIndustry, setActiveIndustry] = useState(0)
-  const [isPaused, setIsPaused] = useState(false)
+  const [activeIndustry, setActiveIndustry] = useState(1)
   const prefersReducedMotion = useReducedMotion()
-  const visibleIndustries = [-1, 0, 1].map((offset) => {
-    const index = (activeIndustry + offset + industries.length) % industries.length
-    return { ...industries[index], index }
-  })
-
-  useEffect(() => {
-    if (isPaused) return undefined
-
-    const interval = window.setInterval(() => {
-      setActiveIndustry((current) => (current + 1) % industries.length)
-    }, 2800)
-
-    return () => window.clearInterval(interval)
-  }, [isPaused])
-
-  const handleBlur = (event) => {
-    if (!event.currentTarget.contains(event.relatedTarget)) setIsPaused(false)
-  }
+  const visibleIndustries = industries.slice(0, 3).map((industry, index) => ({
+    ...industry,
+    index,
+  }))
 
   return (
     <section className="section industries-section" id="portfolio" aria-labelledby="industries-title">
@@ -59,10 +44,6 @@ export default function Portfolio() {
             className="industry-list"
             role="group"
             aria-label="Select an industry"
-            onMouseEnter={() => setIsPaused(true)}
-            onMouseLeave={() => setIsPaused(false)}
-            onFocusCapture={() => setIsPaused(true)}
-            onBlurCapture={handleBlur}
           >
             <motion.div
               className="industry-list-items"
