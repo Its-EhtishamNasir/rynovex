@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
+import { motion, useReducedMotion } from 'framer-motion'
 import {
   ArrowRight,
   BookOpen,
@@ -64,34 +64,33 @@ export default function Portfolio() {
             onFocusCapture={() => setIsPaused(true)}
             onBlurCapture={handleBlur}
           >
-            <AnimatePresence initial={false} mode="wait">
-              <motion.div
-                className="industry-list-items"
-                key={activeIndustry}
-                initial={prefersReducedMotion ? false : { opacity: 0, y: 12 }}
-                animate={{ opacity: 1, y: 0 }}
-                exit={prefersReducedMotion ? undefined : { opacity: 0, y: -12 }}
-                transition={{ duration: prefersReducedMotion ? 0 : 0.5, ease: 'easeInOut' }}
-              >
-                {visibleIndustries.map(({ id, label, Icon, index }) => {
-                  const isActive = index === activeIndustry
-                  return (
-                    <button
-                      type="button"
-                      key={id}
-                      className={isActive ? 'active' : ''}
-                      aria-pressed={isActive}
-                      onClick={() => setActiveIndustry(index)}
-                    >
-                      <span className="industry-icon">
-                        <Icon size={28} strokeWidth={1.7} aria-hidden="true" />
-                      </span>
-                      <span className="industry-label">{label}</span>
-                    </button>
-                  )
-                })}
-              </motion.div>
-            </AnimatePresence>
+            <motion.div
+              className="industry-list-items"
+              initial={false}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: prefersReducedMotion ? 0 : 0.35, ease: 'easeInOut' }}
+              layout="position"
+            >
+              {visibleIndustries.map(({ id, label, Icon, index }) => {
+                const isActive = index === activeIndustry
+                return (
+                  <motion.button
+                    layout
+                    type="button"
+                    key={id}
+                    className={isActive ? 'active' : ''}
+                    aria-pressed={isActive}
+                    onClick={() => setActiveIndustry(index)}
+                    transition={{ duration: prefersReducedMotion ? 0 : 0.35, ease: 'easeInOut' }}
+                  >
+                    <span className="industry-icon">
+                      <Icon size={28} strokeWidth={1.7} aria-hidden="true" />
+                    </span>
+                    <span className="industry-label">{label}</span>
+                  </motion.button>
+                )
+              })}
+            </motion.div>
           </div>
 
           <a className="industries-cta" href="#contact">
